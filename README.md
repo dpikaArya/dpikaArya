@@ -1,4 +1,4 @@
-🌿 Curiosity. Science. Innovation. Impact.
+🌿 **Curiosity. Science. Innovation. Impact.**
 
 I find my passion in connecting these four.
 
